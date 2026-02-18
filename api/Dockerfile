@@ -1,8 +1,8 @@
 FROM mcr.microsoft.com/dotnet/sdk:8.0 AS build
 WORKDIR /src
-COPY ["AFTP.API.csproj", "."]
+COPY ["api/AFTP.API.csproj", "."]
 RUN dotnet restore "./AFTP.API.csproj"
-COPY . .
+COPY api/ .
 RUN dotnet publish "./AFTP.API.csproj" -c Release -o /app/publish
 
 FROM mcr.microsoft.com/dotnet/aspnet:8.0 AS final

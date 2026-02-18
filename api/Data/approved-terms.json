@@ -1,0 +1,88 @@
+{
+  "approvedGeneralTerms": {
+    "engagement": [
+      "engagement history",
+      "activity patterns",
+      "platform activity",
+      "user engagement level",
+      "engagement profile",
+      "platform usage",
+      "interaction patterns"
+    ],
+    "account": [
+      "account history",
+      "account characteristics",
+      "account profile",
+      "user preferences",
+      "account information",
+      "profile characteristics"
+    ],
+    "personaCategories": [
+      "High Engagement",
+      "Active User",
+      "Established User",
+      "Regular User",
+      "New User"
+    ],
+    "decisionFactors": [
+      "engagement history",
+      "activity patterns",
+      "account history",
+      "user preferences",
+      "account characteristics",
+      "platform activity",
+      "interaction patterns"
+    ],
+    "guidance": {
+      "engagement": [
+        "Increasing your platform engagement and activity may improve future decisions",
+        "Regular use of platform features may enhance your account profile",
+        "Consistent activity patterns are considered in decision-making",
+        "Explore different platform features to enhance your engagement profile",
+        "Using various platform features may improve your account profile"
+      ],
+      "account": [
+        "Update your account information to reflect your current status",
+        "Keep your user preferences up to date",
+        "Ensure your account profile is current",
+        "Your account characteristics may change over time",
+        "Future requests may have different outcomes based on updated account characteristics"
+      ],
+      "time": [
+        "Your account profile is dynamic and may change as you continue using the platform",
+        "Check back later as your account profile evolves",
+        "This decision isn't final - you can reapply in the future"
+      ]
+    }
+  },
+  "offLimitsTerms": [
+    "credit score",
+    "credit card",
+    "spending",
+    "spend",
+    "transaction",
+    "balance",
+    "payment history",
+    "annual spending",
+    "spending threshold",
+    "number of transactions",
+    "account balance",
+    "dollar amount",
+    "$",
+    "threshold",
+    "cutoff",
+    "weight",
+    "percentage",
+    "%",
+    "algorithm",
+    "proprietary",
+    "specific",
+    "exact"
+  ],
+  "validationRules": {
+    "failClosed": true,
+    "requireHumanReviewOnFailure": true,
+    "caseSensitive": false,
+    "partialMatch": true
+  }
+}
